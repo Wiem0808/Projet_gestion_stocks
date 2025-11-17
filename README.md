@@ -61,8 +61,4 @@ model/
 ```
 
 
-## 👤 Auteur
 
-developed by Hsairi Wiem
-
-N’hésite pas à me donner plus d’informations pour enrichir le README !
